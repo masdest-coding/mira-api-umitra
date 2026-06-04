@@ -1,0 +1,3 @@
+# Isi file .gitignore
+node_modules/
+.env
